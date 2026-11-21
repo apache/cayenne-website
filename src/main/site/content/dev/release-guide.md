@@ -216,6 +216,15 @@ select the staging repo and click "Release".
   svn rm https://dist.apache.org/repos/dist/release/cayenne/Y.Y
   ```
 
+* (6.0 and newer) Point the Claude Code plugin at the released version. The plugin downloads the
+  `cayenne-mcp-server` and `cayenne-modeler` jars of the version set in `ai-plugin/.claude-plugin/plugin.json`, so
+  only do this after the Maven artifacts are published. On the branch the release was made from (`master` or
+  `STABLE-X.X`), set the version in the MCP server arguments to the release version, then commit and push:
+  ```json
+  "--server-version", "X.X"
+  ```
+  The version stays there until the next release. It is not set back to a `-SNAPSHOT`.
+
 * [Tell Jira](https://issues.apache.org/jira/plugins/servlet/project-config/CAY/versions)
  that the release has been released. Ensure there is another milestone or
 release target already created for further work, but this was probably
