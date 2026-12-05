@@ -89,18 +89,12 @@
 		overflow-y: auto;
 		overflow-x: hidden;
 		left: 0;
-		top: $cd-docs-nav-offset; //11.5rem;
+		top: $cd-docs-nav-offset;
 		@include media-breakpoint-up(lg) {
 			max-height: calc(100vh - #{$cd-docs-nav-offset});
 		}
 		
-		// .nav ul a {
-		// 	margin-left: 2rem;
-		// }
 
-		// .cd-toc-item li {
-		// 	padding-left: 5rem;
-		// }
 
 		// 0 level links
 		.cd-toc-link {
@@ -113,9 +107,6 @@
 			&.active {
 				padding-bottom: 0;
 
-				// + .toc-side {
-				// 	padding-bottom: .5rem;
-				// }
 			}
 
 		}
@@ -126,7 +117,6 @@
 
 		    &.active {
 		    	color: $headings-color;
-		    	// font-weight: $font-weight-bold;
 		    	position: relative;
 
 		    	&:before {
@@ -135,10 +125,10 @@
 					z-index: -1;
 
 					top: -.2em;
-					right: -20.4em; // 8.4em
+					right: -20.4em;
 					bottom: -.2em;
 					left: -.4em;
-					background: rgba(#000, 0.04); //rgba($primary, 0.1); //#ffd9d9
+					background: rgba(#000, 0.04);
 		    	}
 
 
@@ -187,10 +177,9 @@
 
 				&:not(:last-child) a {
 					margin-top: .5em;
-					margin-bottom: 0; // .5em;
+					margin-bottom: 0;
 				}
 				
-				// instead of .5em; above
 				a {
 					margin-top: .5em;
 				}
@@ -201,11 +190,6 @@
 				font-size: .9em;
 				font-weight: $font-weight-normal;
 
-				// text truncate by ellipsis
-				// display: block;
-				// text-overflow: ellipsis;
-				// overflow: hidden;
-				// white-space: nowrap;
 			}
 
 		}
@@ -219,14 +203,6 @@
 			display: none;
 		}
 		#toc {
-		    // order: 2;
-			// position: sticky;
-			// max-height: calc(100vh - 11.5rem);
-			// overflow-y: auto;
-			// right: 0;
-			// font-weight: 400;
-			// padding: 1rem 0rem 1rem .5rem;
-			// top: 11.5rem;
 			
 			#toctitle {
 			    margin-bottom: .8rem;
@@ -250,7 +226,6 @@
 			a {
 			    display: inline-block;
 			    line-height: 1.6;
-			    // margin-bottom: .4rem;
 			}
 		}
 
@@ -353,7 +328,6 @@
 				
 				// Сontent in admonition block
 				.content {
-				    // font-size: .75em;
 				    font-weight: $font-weight-light;
 				    color: $text-muted;
 

@@ -30,7 +30,6 @@ disableKinds:
 disableHugoGeneratorInject: true
 disablePathToLower: true
 enableRobotsTXT: true
-#googleAnalytics: 'UA-7036673-1' # disabled per Apache privacy policy
 
 params:
   sitemapExcludes: ["/categories/", "/tags/", "/about/", "/legacy/",

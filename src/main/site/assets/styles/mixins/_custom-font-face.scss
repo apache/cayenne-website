@@ -18,25 +18,10 @@
  */
 // CUSTOM FONT-FACE
 @mixin customFontFace($family,$src,$weight: 400,$style: normal) {
-  // $weight_map: (
-  //   "100" : "thin",
-  //   "300" : "light",
-  //   "400" : "normal",
-  //   "500" : "medium",
-  //   "600" : "semibold",
-  //   "700" : "bold",
-  //   "800" : "extrbold",
-  //   "900" : "black"
-  //   ); 
-
-  // $weight_val: map-get($weight_map, $weight);
-
   @font-face {
-    // $src_weight: if($weight != "400", "", $weight_val);
     font-family: $family;
     src: url('#{$src}.eot'); // IE9 compat
     src: url('#{$src}.eot?#iefix') format('embedded-opentype'), // IE8 and below
-      // url("#{$src}.otf") format("opentype"),
     url('#{$src}.woff') format('woff'), // standards
     url('#{$src}.ttf') format('truetype'), // Safari, Android, iOS
     url('#{$src}.svg##{$family}') format('svg'); // legacy iOS

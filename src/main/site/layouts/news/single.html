@@ -4,19 +4,15 @@
 {{ $baseurl := .Site.BaseURL }}
 
     <main class="container  py-5">
-        <!-- <div class="row">
-            <div class="col"> -->
-                <section>
-                    <article>
-                        <h1 class="text-center">
-                            {{- .Title -}}<br />
-                            <small class="font-size-1rem text-muted">{{ .Date.Format "Jan 02, 2006" }}</small>
-                        </h1>
-                        {{ .Content }}
-                    </article>
-                </section>
-            <!-- </div>
-        </div> -->
+        <section>
+            <article>
+                <h1 class="text-center">
+                    {{- .Title -}}<br />
+                    <small class="font-size-1rem text-muted">{{ .Date.Format "Jan 02, 2006" }}</small>
+                </h1>
+                {{ .Content }}
+            </article>
+        </section>
         <div class="pb-3"><!-- gap 3rem --></div>
         <div class="row">
             <div class="col-12 col-md-6  text-center text-md-left">

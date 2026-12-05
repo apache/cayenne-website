@@ -20,7 +20,6 @@
 // MAIN
 
 // Theming Bootstrap v4 bet2
-// Bootstrap v4 bet2
 @import "../vendor/bootstrap/scss/functions";
 @import "variables";
 
@@ -43,9 +42,6 @@
 @import "../vendor/font-awesome/scss/font-awesome";
 @include customFontFace('fontawesome', 'fonts/fontawesome-webfont', 400);
 
-// Bootstrap v4 bet2
-//@import "../vendor/bootstrap/scss/bootstrap";
-// this is for future, when we understand we can exclude
 @import 'bootstrap-optimized';
 // Highlight.js
 @import '../vendor/highlight.js/styles/github';
@@ -91,7 +87,7 @@
 		.breadcrumb-dark,
 		.bg-dark.breadcrumb {
 			&.breadcrumb {
-				background-color: transparent;// $breadcrumb-dark-bg;
+				background-color: transparent;
 			}
 
 			.breadcrumb-item {
@@ -166,7 +162,6 @@
 		// caret
 		.dropdown-toggle:after {
 			margin-left: 0.5em;
-			// vertical-align: middle;
 			top: .1em;
 			position: relative;
 		}
@@ -243,20 +238,19 @@
 				// Lists general
 				li {
 					position: relative;
-			    	margin-bottom: .5em; //.675
+			    	margin-bottom: .5em;
 					list-style: none inside;
 				}
 
 				// UL `black circle`
 				ul {
 					padding: 0 0 0 2.5em;
-					// margin-bottom: 0;
 
 					li:before {
 						counter-increment: term;
 						content: '\25CF';
 
-						color: rgba(#000, .5); //$body-color;
+						color: rgba(#000, .5);
 
 						width: 2em;
 						margin-right: .5em;
@@ -347,14 +341,11 @@
 
 		// TOPBAR
 		#topbar .breadcrumb {
-			padding-top: $topbar-nav-pt; 			//.375rem; //6px;
-			padding-bottom: $topbar-nav-pb; 	//.125rem; //2px; 
+			padding-top: $topbar-nav-pt;
+			padding-bottom: $topbar-nav-pb;
 		}
 
 		// NAVBAR
-		// .navbar {
-		// 	box-shadow: 0 4px 20px 0px rgba(220, 86, 86, 0.5);
-		// }
 
 		.navbar-brand {
 			margin-right: 3rem;
@@ -453,12 +444,8 @@
 		}
 
 		.embed-responsive {
-			// box-shadow: 0 0 13px 0px rgba(0, 0, 0, 0.1), 0 0 0 0.5em rgba(220,86,86,.1);
-			// box-shadow: 0 0 13px 0px rgba(0, 0, 0, 0.1);
-			//box-shadow: 0 0 0px 4px rgba(0, 0, 0, 0.11); // 0 0 5px 4px rgba(0,0,0,.11)
-			// box-shadow: 0 0 0 0.5em rgba(0, 0, 0, 0.1); 
 			box-shadow: 0 0 20px 10px rgba(0,0,0,.11);
-			border-radius: 2px; // .5em;
+			border-radius: 2px;
 			max-width: 560px;
 			
 			@include media-breakpoint-down(xs) {
@@ -498,8 +485,6 @@
 		@include media-breakpoint-up(lg) { 
 			.footer-nav {
 			overflow: hidden;
-			// padding-right: $footer-nav-gutter-width / 2;
-			// padding-left: $footer-nav-gutter-width / 2;
 
 				.row {
 					margin-left: ($footer-nav-gutter-width / -2);
