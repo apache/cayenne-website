@@ -4,7 +4,7 @@
 <main class="container  py-5">
     <section>
         <h1 class="text-center">{{ .Title }}</h1>
-        {{- range where $.Site.Data.cayenne.releases "downloadable" true -}}
+        {{- range where hugo.Data.cayenne.releases "downloadable" true -}}
         {{- if eq .customLink nil -}}
             {{- $.Scratch.Set "link" (printf "%s/cayenne-%s" .latestRevision .latestRevision) -}}
         {{- else -}}
@@ -38,7 +38,7 @@
         <div class="tab-content  px-1 pt-1 mb-5" id="tab_{{ $urlFriendlyRevision }}_content">
             <div class="tab-pane fade show active" id="bin_{{ $urlFriendlyRevision }}" role="tabpanel" aria-labelledby="bin_{{ $urlFriendlyRevision }}-tab">
                 <ul class="list-unstyled">
-                    {{- range $.Site.Data.download.extensions -}}
+                    {{- range hugo.Data.download.extensions -}}
                     <li>
                         {{- if .scarf -}}
                         <a href="https://apachecayenne.gateway.scarf.sh/modeler-{{ .scarf }}/{{ $revision }}">Cayenne {{ $revision }}</a>

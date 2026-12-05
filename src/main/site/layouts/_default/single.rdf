@@ -39,7 +39,7 @@
         <category rdf:resource="http://projects.apache.org/category/network-client" />
         <category rdf:resource="http://projects.apache.org/category/xml" />
         <category rdf:resource="http://projects.apache.org/category/web-framework" />
-        {{ range $.Site.Data.cayenne.releases -}}
+        {{ range hugo.Data.cayenne.releases -}}
         <release>
             <Version>
                 <name>{{ .type }}</name>

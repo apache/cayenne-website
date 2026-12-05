@@ -13,8 +13,7 @@
         <meta name="msapplication-TileImage" content="/img/favicon/mstile-144x144.png">
         <meta name="msapplication-config" content="/img/favicon/browserconfig.xml">
         <meta name="theme-color" content="#ffffff">
-        <link rel="stylesheet" href="{{ "css/styles.css" | absURL }}"/>
-        <script src="{{ "js/bundle.js" | absURL }}"></script>
+        {{ partialCached "head_assets.html" . }}
         {{ if .Title -}}
         <title>{{ .Title }} &middot; {{ .Site.Title }}</title>
         {{- else -}}
@@ -24,5 +23,5 @@
 {{- $headVersion := "" -}}
 {{- $headUrlParts := split .RelPermalink "/" -}}
 {{- if and (isset $headUrlParts 3) (eq (index $headUrlParts 1) "docs") }}{{ $headVersion = index $headUrlParts 2 }}{{ end -}}
-{{- $headLegacy := and (ne $headVersion "") (not (where (where $.Site.Data.cayenne.releases "version" $headVersion) "docs" true)) -}}
+{{- $headLegacy := and (ne $headVersion "") (not (where (where hugo.Data.cayenne.releases "version" $headVersion) "docs" true)) -}}
     <body {{ if not (eq .Params.cayenneNoToc true) }}data-spy="scroll" data-target=".toc-side"{{ end }} class="cd-head{{ if $headLegacy }} cd-legacy{{ end }}">

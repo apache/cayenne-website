@@ -13,8 +13,7 @@
         <meta name="msapplication-TileImage" content="/img/favicon/mstile-144x144.png">
         <meta name="msapplication-config" content="/img/favicon/browserconfig.xml">
         <meta name="theme-color" content="#ffffff">
-        <link rel="stylesheet" href="{{ "css/styles.css" | absURL }}"/>
-        <script src="{{ "js/bundle.js" | absURL }}"></script>
+        {{ partialCached "head_assets.html" . }}
         <script src="https://www.apachecon.com/event-images/snippet.js"></script>
         {{ if .Title -}}
         <title>{{ .Title }} &middot; {{ .Site.Title }}</title>

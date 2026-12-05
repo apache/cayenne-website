@@ -4,9 +4,9 @@ Contains sources of [Cayenne website](http://cayenne.apache.org).
 
 ## How To Run
 
-### Dev mode
+### Preview Locally
 
-Just clone and run maven, nothing else required.
+Requires Maven and macOS or Linux. Nothing else needs to be installed.
 
 ```
 git clone https://gitbox.apache.org/repos/asf/cayenne-website.git
@@ -14,13 +14,8 @@ cd cayenne-website
 mvn
 ```
 
-Open http://localhost:3000 in your browser. In dev mode site supports live-reloading.
-
-:grey_exclamation: _You can change host and port by setting `dev.host` and `dev.port` properties:_
-   
-```
-mvn -Ddev.host="my.local" -Ddev.port="8080"
-```
+Then open http://localhost:3000. Any changes to the site sources show up in the browser automatically. Stop with
+`Ctrl+C`.
 
 ### Publish Site Update
 
@@ -85,38 +80,28 @@ These scripts don't commit changes so you should commit them manually and publis
 
 ## Advanced 
 
-Node.js, Yarn, Gulp and Hugo tools are used to build this site, Maven used just to bootstrap Node.js and Yarn tools and launch Gulp tasks.
-Hugo binaries managed by [hugo-bin](https://www.npmjs.com/package/hugo-bin) NPM module.
+The site is built by [Hugo](https://gohugo.io). Maven only runs it via the `bin/hugo` script, which downloads the
+pinned versions of Hugo and [Dart Sass](https://sass-lang.com/dart-sass) (used by Hugo to compile the styles) on the
+first run and caches them in `~/.cache/cayenne-website`. The script can also be used directly, e.g.:
+
+```
+bin/hugo server --source src/main/site
+```
+
+To upgrade Hugo or Dart Sass, change the versions and the checksums at the top of `bin/hugo`.
 
 ### Src structure
 
-There are two main parts of the site src:
-* `src/main/assets` assets processed by [Gulp](https://gulpjs.com) tasks
+* `bin/hugo` - runs the pinned Hugo version
+* `src/main/site` - the site sources processed by Hugo
 
-    * `/gulp/` - list of Gulp tasks
-    
-        Important tasks:
-        * `hugo.js` - contains tasks that launch Hugo to process all content
-        * `images.js` - compress and copy images
-        * `reference.js` - replace references to generated resources inside content
-        * `revision.js` - generate manifest file with resources versions
-        * `scripts.js` - launch Webpack to process JavaScript resources
-        * `serve.js` - launch dev-version of site with live-reloading
-        * `styles.js` - generate CSS bundle (concat, minify, etc..)
-    * `/images/` - images that will be compressed and published into site `/img` directory, 
-    you can put any stuff used by site here (see `/gulp/images.js`)
-    * `/scripts/` - JavaScript sources, `main.js` is an entry point for the final bundle,
-    will be processed by Webpack (see `/gulp/scripts.js`)
-    * `/styles/` - Sass sources, `main.scss` is an entry point for the final bundle
-    (see `/gulp/styles.js`)
-    * `gulpfile.js` - main file for Gulp tasks, define some global path constants
-    * `package.json` - all project dependencies are defined here
-
-* `src/main/site` assets processed by [Hugo](https://gohugo.io) site generator
-
+    * `/assets/` - styles and scripts compiled and bundled by Hugo, see `/layouts/partials/head_assets.html`
+        * `/scripts/` - JavaScript sources, `main.js` is an entry point for the final bundle
+        * `/styles/` - Sass sources, `main.scss` is an entry point for the final bundle
+        * `/vendor/` - third-party libraries (Bootstrap, jQuery, highlight.js, etc.), see `/vendor/README.md`
     * `/content/` - main content part of the site, markdown and HTML files
     * `/data/` - data files in *yaml* format
     * `/layouts/` - site templates, using [GO templates](https://golang.org/pkg/text/template/)
-    * `/static/` - files that will be copied as is to the final site content, note that `js`, `img` and `css` directories
-    are processed via Gulp tasks, and shouldn't be used directly, instead use coresponding directories in `assets`.     
+    * `/static/` - files that will be copied as is to the final site content, including images (`/img/`) and
+    fonts (`/css/fonts/`)
     * `config.yaml` - Hugo configuration

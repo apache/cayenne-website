@@ -22,7 +22,7 @@
   {{- end -}}
   {{ end }}
   {{- $baseUrl := .Site.BaseURL -}}
-  {{- range where $.Site.Data.cayenne.releases "javaDoc" "online" }}
+  {{- range where hugo.Data.cayenne.releases "javaDoc" "online" }}
   <url>
     <loc>{{ $baseUrl }}docs/{{ .version }}/api/</loc>
   </url>

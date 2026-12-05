@@ -62,6 +62,18 @@ menu:
       parent: collaboration
 
 
+module:
+  mounts:
+    # "*.toc.html" files generated from Asciidoc are not pages. They are only included in the docs sidebar via
+    # "readFile"
+    - source: content
+      target: content
+      files: ['! **/*.toc.html']
+
+security:
+  # Hugo ignores the HTML content files by default. The docs generated from Asciidoc are HTML.
+  allowContent: ['! ^text/org$']
+
 markup:
   goldmark:
     renderer:

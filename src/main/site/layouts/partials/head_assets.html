@@ -1,0 +1,24 @@
+{{- /*
+    Site styles and scripts, compiled from "assets" (third-party libraries are in "assets/vendor"). Hugo appends a
+    content hash to the file names, so the browsers pick up the changes despite the long cache times.
+*/ -}}
+{{- $css := resources.Get "styles/main.scss"
+    | css.Sass (dict
+        "targetPath" "css/styles.css"
+        "outputStyle" "compressed"
+        "silenceDeprecations" (slice "import" "global-builtin" "slash-div" "color-functions" "if-function" "abs-percent")) -}}
+{{- /* The styles contain non-ASCII characters (e.g. list bullets), and Hugo drops the BOM that Dart Sass uses to mark
+    them, so declare the encoding explicitly */ -}}
+{{- $css = slice (resources.FromString "styles/charset.css" "@charset \"UTF-8\";") $css
+    | resources.Concat "css/styles.css"
+    | fingerprint -}}
+{{- $js := resources.Get "scripts/main.js"
+    | js.Build (dict
+        "targetPath" "js/bundle.js"
+        "format" "iife"
+        "minify" true
+        "shims" (dict "jquery" "vendor/jquery/dist/jquery.js" "popper.js" "vendor/popper.js/dist/umd/popper.js"))
+    | fingerprint -}}
+<link rel="stylesheet" href="{{ $css.Permalink }}"/>
+        <script src="{{ $js.Permalink }}"></script>
+{{- /* no trailing newline, the including template has its own */ -}}

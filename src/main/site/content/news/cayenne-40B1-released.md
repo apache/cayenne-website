@@ -95,7 +95,7 @@ BTW, here is an example of the Gradle plugin use :
 * {{% jira 2265 %}} ServerRuntime.builder() fails to set default runtime name when a the project file doesn't follow recognized pattern
 * {{% jira 2273 %}} Modeler: default suggested cgen location is rooted in subpackage
 * {{% jira 2275 %}} Documentation: tutorial is out of sync with 4.0.M5 version
-* {{% jira 2276 %}} PrePersist listener registered as PostPersist in LifecycleCallbackRegistry.addListener(Class<?>, LifecycleListener)
+* {{% jira 2276 %}} PrePersist listener registered as PostPersist in LifecycleCallbackRegistry.addListener(Class\<?>, LifecycleListener)
 * {{% jira 2279 %}} cdbimport: skip PK comparison for VIEWs
 * {{% jira 2281 %}} ObjEntity attribute overrides are never deleted
 * {{% jira 2284 %}} Expression likeIgnoreCase can't handle unicode chars in in-memory evaluation

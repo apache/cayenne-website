@@ -47,10 +47,10 @@ These great additions to Fluent API are new in M5:
     // Object[1] is a price (Double)
     // GROUP BY clause is generated automatically based on the query semantics
     List<Object[]> nameAndMinPrice = ObjectSelect.query(Artist.class)
-    				    .columns(Artist.ARTIST_NAME, minPrice)
-    				    .having(minPrice.gt(2000.0))
-    				    .select(context);
-    				
+                        .columns(Artist.ARTIST_NAME, minPrice)
+                        .having(minPrice.gt(2000.0))
+                        .select(context);
+                    
 *SQL Functions*
     
     Property<Integer> nameLength = Artist.ARTIST_NAME.length();

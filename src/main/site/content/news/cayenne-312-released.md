@@ -18,4 +18,4 @@ It can be downloaded from [here](/download.html).
 * {{% jira 2137 %}} When generating SQL from EJBQL, use "AND" to separate multiple join conditions
 * {{% jira 2175 %}} AliasName used in EJBQLQuery is not working if it contains mixed case
 * {{% jira 2226 %}} PK generation for Frontbase: PK cache size must be ignored
-* {{% jira 2276 %}} PrePersist listener registered as PostPersist in LifecycleCallbackRegistry.addListener(Class<?>, LifecycleListener)
+* {{% jira 2276 %}} PrePersist listener registered as PostPersist in LifecycleCallbackRegistry.addListener(Class\<?>, LifecycleListener)

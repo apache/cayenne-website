@@ -9,10 +9,10 @@
     {{ $docId = index $urlComponents 3 }}
 {{ end }}
 {{ $currentPageURL := .RelPermalink }}
-{{ $isLegacy := not (where (where $.Site.Data.cayenne.releases "version" $docVersion) "docs" true) }}
+{{ $isLegacy := not (where (where hugo.Data.cayenne.releases "version" $docVersion) "docs" true) }}
 
 
-{{- range where $.Site.Data.cayenne.releases "docs" true -}}
+{{- range where hugo.Data.cayenne.releases "docs" true -}}
 {{- $ver := .version -}}
 {{- $.Scratch.SetInMap "indexUrlByVersion" $ver (printf "/docs/%s/api/" $ver) -}}
     {{- range (sort (where $.Site.Pages "Kind" "page") "Weight" "desc") -}}
@@ -40,7 +40,7 @@
                                 Cayenne Version {{ $docVersion }}
                             </a>
                             <div class="dropdown-menu">
-                                {{ range where $.Site.Data.cayenne.releases "docs" true -}}
+                                {{ range where hugo.Data.cayenne.releases "docs" true -}}
                                 {{- $ver := .version -}}
                                 <a class="dropdown-item" href="{{ index $urlByVersion $ver }}">Version {{ $ver }} ({{ .type }})</a>
                                 {{- end }}
@@ -79,7 +79,7 @@
                     <div class="cd-toc-item">
                         <!-- this range should return a single collection element,
                         but we don't check it here and just iterate on all elements returned -->
-                        {{- range where $.Site.Data.cayenne.releases "version" $docVersion -}}
+                        {{- range where hugo.Data.cayenne.releases "version" $docVersion -}}
                         {{- if or (eq .javaDoc "online") (eq .javaDoc "no-index") }}
                         <!-- Online version of JavaDocs -->
                         <a class="cd-toc-link" href="/docs/{{ .version }}/api/">JavaDoc</a>
