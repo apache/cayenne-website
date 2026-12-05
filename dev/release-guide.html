@@ -3,18 +3,18 @@
     <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1.3">
-        <link rel="apple-touch-icon" sizes="180x180" href="/img/favicon/apple-touch-icon-04cb17e028.png">
-        <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon/favicon-32x32-12431ee8eb.png">
-        <link rel="icon" type="image/png" sizes="16x16" href="/img/favicon/favicon-16x16-4f316e4d55.png">
-        <link rel="manifest" href="/img/favicon/manifest-65e6aaa49e.json">
-        <link rel="mask-icon" href="/img/favicon/safari-pinned-tab-558c1991b1.svg" color="#dc5656">
-        <link rel="shortcut icon" href="/img/favicon/favicon-6cef91375b.ico">
+        <link rel="apple-touch-icon" sizes="180x180" href="/img/favicon/apple-touch-icon.png">
+        <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon/favicon-32x32.png">
+        <link rel="icon" type="image/png" sizes="16x16" href="/img/favicon/favicon-16x16.png">
+        <link rel="manifest" href="/img/favicon/manifest.json">
+        <link rel="mask-icon" href="/img/favicon/safari-pinned-tab.svg" color="#dc5656">
+        <link rel="shortcut icon" href="/img/favicon/favicon.ico">
         <meta name="msapplication-TileColor" content="#ffffff">
-        <meta name="msapplication-TileImage" content="/img/favicon/mstile-144x144-34e7696278.png">
-        <meta name="msapplication-config" content="/img/favicon/browserconfig-82ff158058.xml">
+        <meta name="msapplication-TileImage" content="/img/favicon/mstile-144x144.png">
+        <meta name="msapplication-config" content="/img/favicon/browserconfig.xml">
         <meta name="theme-color" content="#ffffff">
-        <link rel="stylesheet" href="https://cayenne.apache.org/css/styles-48eeb4a134.css"/>
-        <script src="https://cayenne.apache.org/js/bundle-c0e6356367.js"></script>
+        <link rel="stylesheet" href="https://cayenne.apache.org/css/styles.48aaedc6ee713164e69bd8adee2f49126ef2b6786cfae89841509fca25c77d1e.css"/>
+        <script src="https://cayenne.apache.org/js/bundle.288670bfe40b1ea7f8c79a6a102c845643190ce55475cff5529e032f3c22a47f.js"></script>
         <script src="https://www.apachecon.com/event-images/snippet.js"></script>
         <title>Release Guide &middot; Apache Cayenne</title>
     </head>
@@ -27,7 +27,7 @@
       <ul class="breadcrumb breadcrumb-sm breadcrumb-dark  container  mb-0">
         <li class="breadcrumb-item dropdown">
           <a class="dropdown-toggle  text-nowrap  pr-1" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
-            <img class="mw-15px  mr-1" src="/img/feather-641aa69d09.svg" />Apache Software Foundation</a>
+            <img class="mw-15px  mr-1" src="/img/feather.svg" />Apache Software Foundation</a>
           <div class="dropdown-menu rounded-0" aria-labelledby="navbarDropdown">
             <a class="dropdown-item" href="https://www.apache.org">Apache Homepage</a>
             <a class="dropdown-item" href="https://www.apache.org/licenses/">License</a>
@@ -43,7 +43,7 @@
     <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
       <div class="container">
         <a class="navbar-brand" href="https://cayenne.apache.org/">
-           <img src="/img/logo_mono_full-d7a19eef61.svg" alt="Apache Cayenne" />
+           <img src="/img/logo_mono_full.svg" alt="Apache Cayenne" />
         </a>
         <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#mainMenu" aria-controls="mainMenu" aria-expanded="false" aria-label="Toggle navigation">
           <span class="navbar-toggler-icon"></span>
@@ -68,12 +68,12 @@
           <ul class="navbar-nav  flex-row justify-content-center  mt-2 mt-lg-0 mb-2 mb-lg-0 " id="social-links-menu">
             <li class="nav-item  d-flex">
               <a class="nav-link  d-flex justify-content-center align-items-center" href="https://github.com/apache/cayenne">
-                <img src="/img/icon_octocat_stars-c24dac94b8.svg" alt="GitHub" />
+                <img src="/img/icon_octocat_stars.svg" alt="GitHub" />
               </a>
             </li>
             <li class="nav-item  d-flex">
               <a class="nav-link  d-flex justify-content-center align-items-center" href="https://twitter.com/ApacheCayenne">
-                <img src="/img/icon_twitter-220a129d14.svg" alt="Twitter" />
+                <img src="/img/icon_twitter.svg" alt="Twitter" />
               </a>
             </li>
           </ul>
@@ -121,12 +121,11 @@ workflow). The <a href="https://cli.github.com/">GitHub CLI</a> (<code>gh</code>
 <li>Update <code>RELEASE-NOTES.txt</code> with actual release name and current date as a release date.</li>
 <li>Check Sources Compliance with <a href="https://creadur.apache.org/rat/">RAT</a>. The Apache RAT Maven plugin
 is already configured in Cayenne:
-<div class="highlight"><pre style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4"><code class="language-bash" data-lang="bash">cd cayenne
-mvn apache-rat:check
-</code></pre></div><p>Rat writes the report to <code>target/rat.txt</code>. Read it and fix any issues.
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>cd cayenne
+</span></span><span style="display:flex;"><span>mvn apache-rat:check
+</span></span></code></pre></div>Rat writes the report to <code>target/rat.txt</code>. Read it and fix any issues.
 Prefer adding a missing license header over adding an exclusion;<br>
-when an exclusion really is warranted it goes into <code>build-tools/rat-excludes</code>.</p>
-</li>
+when an exclusion really is warranted it goes into <code>build-tools/rat-excludes</code>.</li>
 </ul>
 
 
@@ -135,11 +134,11 @@ when an exclusion really is warranted it goes into <code>build-tools/rat-exclude
 <ul>
 <li>
 <p>Create a Git tag and Create Maven Staging Repository:</p>
-<div class="highlight"><pre style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4"><code class="language-bash" data-lang="bash">cd cayenne
-mvn release:clean
-mvn release:prepare -DpreparationGoals<span style="color:#f92672">=</span><span style="color:#e6db74">&#34;clean install&#34;</span> -DautoVersionSubmodules<span style="color:#f92672">=</span>true
-mvn release:perform <span style="color:#f92672">[</span>-Dgpg.keyname<span style="color:#f92672">=</span>B8AF90BF<span style="color:#f92672">]</span>
-</code></pre></div><p><code>release:perform</code> activates the <code>release</code> profile on its own (<code>releaseProfiles</code> in the root <code>pom.xml</code>).
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>cd cayenne
+</span></span><span style="display:flex;"><span>mvn release:clean
+</span></span><span style="display:flex;"><span>mvn release:prepare -DpreparationGoals<span style="color:#f92672">=</span><span style="color:#e6db74">&#34;clean install&#34;</span> -DautoVersionSubmodules<span style="color:#f92672">=</span>true
+</span></span><span style="display:flex;"><span>mvn release:perform <span style="color:#f92672">[</span>-Dgpg.keyname<span style="color:#f92672">=</span>B8AF90BF<span style="color:#f92672">]</span>
+</span></span></code></pre></div><p><code>release:perform</code> activates the <code>release</code> profile on its own (<code>releaseProfiles</code> in the root <code>pom.xml</code>).
 The profile (named <code>gpg</code> prior to 5.0-M4) does two things: it GPG-signs the artifacts,
 and it attaches a <code>-sources.jar</code> and a <code>-javadoc.jar</code>. <code>release:prepare</code> also pushes the release tag,
 which is the input for the next step.</p>
@@ -178,15 +177,15 @@ the source release. Finally it writes a <code>.sha512</code> for each file.</p>
 <p>When the run is green, its summary shows the tag and commit, lists the files with their size and SHA-512, and
 gives the commands for the next two steps.
 Download the <code>cayenne-X.X-dist</code> artifact (it is kept for 30 days):</p>
-<div class="highlight"><pre style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4"><code class="language-bash" data-lang="bash">gh run download &lt;run-id&gt; --repo apache/cayenne --name cayenne-X.X-dist --dir cayenne-X.X-dist
-</code></pre></div><p>Without <code>gh</code>, download it from the <em>Artifacts</em> section at the bottom of the run page. GitHub serves it as a zip,
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>gh run download &lt;run-id&gt; --repo apache/cayenne --name cayenne-X.X-dist --dir cayenne-X.X-dist
+</span></span></code></pre></div><p>Without <code>gh</code>, download it from the <em>Artifacts</em> section at the bottom of the run page. GitHub serves it as a zip,
 unpack it into a <code>cayenne-X.X-dist</code> folder:</p>
-<div class="highlight"><pre style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4"><code class="language-bash" data-lang="bash">unzip cayenne-X.X-dist.zip -d cayenne-X.X-dist
-</code></pre></div></li>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>unzip cayenne-X.X-dist.zip -d cayenne-X.X-dist
+</span></span></code></pre></div></li>
 <li>
 <p>Sign the files, from a checkout of the release tag (more on signing <a href="https://www.apache.org/dev/release-signing.html">here</a>):</p>
-<div class="highlight"><pre style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4"><code class="language-bash" data-lang="bash">build-tools/release/sign-and-stage.sh cayenne-X.X-dist X.X <span style="color:#f92672">[</span>gpg-key-id<span style="color:#f92672">]</span>
-</code></pre></div><p>The script verifies the checksums, writes an ASCII-armored detached signature (<code>.asc</code>) for each file and verifies
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>build-tools/release/sign-and-stage.sh cayenne-X.X-dist X.X <span style="color:#f92672">[</span>gpg-key-id<span style="color:#f92672">]</span>
+</span></span></code></pre></div><p>The script verifies the checksums, writes an ASCII-armored detached signature (<code>.asc</code>) for each file and verifies
 it, checks that your key is in <code>KEYS</code>, and prints (does not run) the <code>svn</code> commands to stage the files.</p>
 </li>
 <li>
@@ -194,13 +193,13 @@ it, checks that your key is in <code>KEYS</code>, and prints (does not run) the 
 <a href="https://dist.apache.org/repos/dist/dev/cayenne/">https://dist.apache.org/repos/dist/dev/cayenne/</a>, in a
 separate folder for each release (see <a href="https://apache.org/legal/release-policy.html#stage">the infrastructure docs</a>).
 These are the commands printed by the script:</p>
-<div class="highlight"><pre style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4"><code class="language-bash" data-lang="bash">svn checkout --depth<span style="color:#f92672">=</span>empty https://dist.apache.org/repos/dist/dev/cayenne cayenne-dist-dev
-cd cayenne-dist-dev
-svn mkdir X.X
-cp ../cayenne-X.X-dist/cayenne-X.X* X.X/
-svn add X.X/*
-svn commit -m <span style="color:#e6db74">&#34;Cayenne X.X release candidate&#34;</span>
-</code></pre></div><p>Then check <code>https://dist.apache.org/repos/dist/dev/cayenne/X.X/</code> in a browser.</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>svn checkout --depth<span style="color:#f92672">=</span>empty https://dist.apache.org/repos/dist/dev/cayenne cayenne-dist-dev
+</span></span><span style="display:flex;"><span>cd cayenne-dist-dev
+</span></span><span style="display:flex;"><span>svn mkdir X.X
+</span></span><span style="display:flex;"><span>cp ../cayenne-X.X-dist/cayenne-X.X* X.X/
+</span></span><span style="display:flex;"><span>svn add X.X/*
+</span></span><span style="display:flex;"><span>svn commit -m <span style="color:#e6db74">&#34;Cayenne X.X release candidate&#34;</span>
+</span></span></code></pre></div><p>Then check <code>https://dist.apache.org/repos/dist/dev/cayenne/X.X/</code> in a browser.</p>
 </li>
 <li>
 <p>To test the workflow in a fork, run it with <code>dry-run</code>: it then skips the repository check and accepts a
@@ -210,37 +209,37 @@ SNAPSHOT version at the tag. Don&rsquo;t use the results of such a run for a rel
 <h3 id="building-the-assemblies-manually">Building the assemblies manually</h3>
 <p><em>NOTE</em>: Only needed if the GitHub workflow can&rsquo;t be used.</p>
 <p><em>Release manager may skip running unit tests here, although release
-evaluators should use the src assembly for <a href="running-unit-tests.html">unit testing</a> and other kinds of testing.</em>
-For further details on a general Cayenne build process check <a href="building-cayenne.html">this page</a>.</p>
+evaluators should use the src assembly for <a href="/dev/running-unit-tests.html">unit testing</a> and other kinds of testing.</em>
+For further details on a general Cayenne build process check <a href="/dev/building-cayenne.html">this page</a>.</p>
 <ul>
 <li>
 <p>Check out the release tag and build the source package, the basis for the binary packages:</p>
-<div class="highlight"><pre style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4"><code class="language-bash" data-lang="bash">git clone https://github.com/apache/cayenne.git --branch <span style="color:#e6db74">&#34;X.X&#34;</span> --depth <span style="color:#ae81ff">1</span>
-cd cayenne
-mvn clean install -Passembly,src
-</code></pre></div></li>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>git clone https://github.com/apache/cayenne.git --branch <span style="color:#e6db74">&#34;X.X&#34;</span> --depth <span style="color:#ae81ff">1</span>
+</span></span><span style="display:flex;"><span>cd cayenne
+</span></span><span style="display:flex;"><span>mvn clean install -Passembly,src
+</span></span></code></pre></div></li>
 <li>
 <p>Unpack <em>cayenne-assembly/target/cayenne-X.X-src.tar.gz</em> and do the binary builds from the unpacked directory
 (NOT FROM GIT CHECKOUT). There are no binaries in a source release, so copy the Gradle wrapper there first:</p>
-<div class="highlight"><pre style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4"><code class="language-bash" data-lang="bash">cp -r ./cayenne-gradle-plugin/gradle ./cayenne-assembly/target/cayenne-X.X-src/cayenne-gradle-plugin/
-</code></pre></div></li>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>cp -r ./cayenne-gradle-plugin/gradle ./cayenne-assembly/target/cayenne-X.X-src/cayenne-gradle-plugin/
+</span></span></code></pre></div></li>
 <li>
 <p>Build the binary assemblies:</p>
-<div class="highlight"><pre style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4"><code class="language-bash" data-lang="bash">mvn clean install -Passembly,generic -DskipTests
-
-<span style="color:#75715e"># You will need to do this on macOS</span>
-mvn clean install -Passembly,mac -DskipTests
-
-<span style="color:#75715e"># You will need to do this on Windows</span>
-mvn clean install -Passembly,windows -DskipTests
-</code></pre></div></li>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>mvn clean install -Passembly,generic -DskipTests
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#75715e"># You will need to do this on macOS</span>
+</span></span><span style="display:flex;"><span>mvn clean install -Passembly,mac -DskipTests
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#75715e"># You will need to do this on Windows</span>
+</span></span><span style="display:flex;"><span>mvn clean install -Passembly,windows -DskipTests
+</span></span></code></pre></div></li>
 <li>
-<p>Sign and checksum each file (&quot;-u&rdquo; can be omitted if you have only one GPG key), then stage them as above:</p>
-<div class="highlight"><pre style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4"><code class="language-bash" data-lang="bash"><span style="color:#75715e"># repeat for every assembly: cayenne-X.X-src.tar.gz, cayenne-X.X.tar.gz (generic),</span>
-<span style="color:#75715e"># cayenne-X.X-win.zip and cayenne-X.X-macosx.dmg</span>
-gpg -a -b -u B8AF90BF cayenne-X.X.tar.gz
-sha512sum cayenne-X.X.tar.gz &gt; cayenne-X.X.tar.gz.sha512   <span style="color:#75715e"># &#34;shasum -a 512&#34; on macOS</span>
-</code></pre></div></li>
+<p>Sign and checksum each file (&quot;-u&quot; can be omitted if you have only one GPG key), then stage them as above:</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span><span style="color:#75715e"># repeat for every assembly: cayenne-X.X-src.tar.gz, cayenne-X.X.tar.gz (generic),</span>
+</span></span><span style="display:flex;"><span><span style="color:#75715e"># cayenne-X.X-win.zip and cayenne-X.X-macosx.dmg</span>
+</span></span><span style="display:flex;"><span>gpg -a -b -u B8AF90BF cayenne-X.X.tar.gz
+</span></span><span style="display:flex;"><span>sha512sum cayenne-X.X.tar.gz &gt; cayenne-X.X.tar.gz.sha512   <span style="color:#75715e"># &#34;shasum -a 512&#34; on macOS</span>
+</span></span></code></pre></div></li>
 </ul>
 
 
@@ -281,9 +280,9 @@ select the staging repo and click &ldquo;Release&rdquo;.</p>
 </li>
 <li>
 <p>Publish downloadable assemblies by moving them to the release repo:</p>
-<div class="highlight"><pre style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4"><code class="language-bash" data-lang="bash">svn mv https://dist.apache.org/repos/dist/dev/cayenne/X.X <span style="color:#ae81ff">\
-</span><span style="color:#ae81ff"></span>       https://dist.apache.org/repos/dist/release/cayenne/
-</code></pre></div></li>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>svn mv https://dist.apache.org/repos/dist/dev/cayenne/X.X <span style="color:#ae81ff">\
+</span></span></span><span style="display:flex;"><span>       https://dist.apache.org/repos/dist/release/cayenne/
+</span></span></code></pre></div></li>
 </ul>
 
 
@@ -292,16 +291,16 @@ select the staging repo and click &ldquo;Release&rdquo;.</p>
 <ul>
 <li>
 <p>Delete a <strong>previous version</strong> of Cayenne release of the same branch from the dist server.
-It should be already [archived by Apache] (<a href="https://www.apache.org/dev/release.html#when-to-archive)">https://www.apache.org/dev/release.html#when-to-archive)</a>. Do this with an svn command like this:</p>
-<div class="highlight"><pre style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4"><code class="language-bash" data-lang="bash">svn rm https://dist.apache.org/repos/dist/release/cayenne/Y.Y
-</code></pre></div></li>
+It should be already [archived by Apache] (<a href="https://www.apache.org/dev/release.html#when-to-archive">https://www.apache.org/dev/release.html#when-to-archive</a>). Do this with an svn command like this:</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>svn rm https://dist.apache.org/repos/dist/release/cayenne/Y.Y
+</span></span></code></pre></div></li>
 <li>
 <p>(6.0 and newer) Point the Claude Code plugin at the released version. The plugin downloads the
 <code>cayenne-mcp-server</code> and <code>cayenne-modeler</code> jars of the version set in <code>ai-plugin/.claude-plugin/plugin.json</code>, so
 only do this after the Maven artifacts are published. On the branch the release was made from (<code>master</code> or
 <code>STABLE-X.X</code>), set the version in the MCP server arguments to the release version, then commit and push:</p>
-<div class="highlight"><pre style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4"><code class="language-json" data-lang="json"><span style="color:#e6db74">&#34;--server-version&#34;</span><span style="color:#960050;background-color:#1e0010">,</span> <span style="color:#e6db74">&#34;X.X&#34;</span>
-</code></pre></div><p>The version stays there until the next release. It is not set back to a <code>-SNAPSHOT</code>.</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-json" data-lang="json"><span style="display:flex;"><span><span style="color:#e6db74">&#34;--server-version&#34;</span><span style="color:#960050;background-color:#1e0010">,</span> <span style="color:#e6db74">&#34;X.X&#34;</span>
+</span></span></code></pre></div><p>The version stays there until the next release. It is not set back to a <code>-SNAPSHOT</code>.</p>
 </li>
 <li>
 <p><a href="https://issues.apache.org/jira/plugins/servlet/project-config/CAY/versions">Tell Jira</a>
@@ -345,22 +344,22 @@ run, so it can be re-run as is. Check and drop the half-filled staging repo in N
 <li>
 <p><strong>Undoing an attempt.</strong> <code>release:rollback</code> restores the backup POMs, commits the revert and
 deletes the tag:</p>
-<div class="highlight"><pre style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4"><code class="language-bash" data-lang="bash">mvn release:rollback
-</code></pre></div><p>It only works <strong>between <code>prepare</code> and <code>perform</code></strong>: a successful <code>release:perform</code> finishes by
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>mvn release:rollback
+</span></span></code></pre></div><p>It only works <strong>between <code>prepare</code> and <code>perform</code></strong>: a successful <code>release:perform</code> finishes by
 calling <code>release:clean</code>, which deletes the <em>release.properties</em> and <em>pom.xml.releaseBackup</em> that
 rollback needs. A <em>failed</em> <code>perform</code> leaves them in place, so rollback still works there. Rollback
 cleans up after itself too, so it is a one-shot.</p>
 <p>It knows nothing about Nexus or SVN: drop the staging repo by hand.
 Tag removal only logs a warning if it fails, so verify it:</p>
-<div class="highlight"><pre style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4"><code class="language-bash" data-lang="bash">git ls-remote --tags origin
-</code></pre></div><p>On <code>STABLE-4.2</code> (maven-release-plugin 2.5.3) the tag is never removed - tag removal was only
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>git ls-remote --tags origin
+</span></span></code></pre></div><p>On <code>STABLE-4.2</code> (maven-release-plugin 2.5.3) the tag is never removed - tag removal was only
 implemented in 3.0.0-M1 - so delete it manually there.</p>
 </li>
 <li>
 <p><strong>Nothing left to roll back</strong>, i.e. <code>perform</code> succeeded but the release must be redone: drop the
 staging repo, then clean up the tag and the two <code>[maven-release-plugin]</code> commits by hand.</p>
-<div class="highlight"><pre style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4"><code class="language-bash" data-lang="bash">git tag -d X.X <span style="color:#f92672">&amp;&amp;</span> git push --delete origin X.X
-</code></pre></div></li>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>git tag -d X.X <span style="color:#f92672">&amp;&amp;</span> git push --delete origin X.X
+</span></span></code></pre></div></li>
 <li>
 <p><strong>Nexus won&rsquo;t close the staging repo.</strong> &ldquo;Missing Signature&rdquo;, or missing sources / javadoc, means
 the <code>release</code> profile was not active. Drop the repo and re-run <code>mvn release:perform -P release</code>.</p>
@@ -372,8 +371,8 @@ repository, so a failed run leaves nothing to clean up - fix the cause and run i
 </li>
 <li>
 <p><strong><code>sign-and-stage.sh</code> warns that the key is not in <code>KEYS</code>.</strong> Append it and publish <code>KEYS</code> before the vote:</p>
-<div class="highlight"><pre style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4"><code class="language-bash" data-lang="bash"><span style="color:#f92672">(</span>gpg --list-sigs &lt;fingerprint&gt; <span style="color:#f92672">&amp;&amp;</span> gpg --armor --export &lt;fingerprint&gt;<span style="color:#f92672">)</span> &gt;&gt; KEYS
-</code></pre></div></li>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span><span style="color:#f92672">(</span>gpg --list-sigs &lt;fingerprint&gt; <span style="color:#f92672">&amp;&amp;</span> gpg --armor --export &lt;fingerprint&gt;<span style="color:#f92672">)</span> &gt;&gt; KEYS
+</span></span></code></pre></div></li>
 <li>
 <p><strong>GPG can&rsquo;t sign.</strong> Export <code>GPG_TTY=$(tty)</code> so the agent can prompt for the passphrase, and pass
 <code>-Dgpg.keyname</code> if you have more than one key. The <code>gpg.passphrase</code> property is deprecated in
@@ -543,7 +542,7 @@ maven-gpg-plugin 3.2.x - use the agent or the <code>MAVEN_GPG_PASSPHRASE</code> 
         <p class="copy xsmall text-center  mw-75 mx-auto mb-0">
             Copyright © 2001-2026 Apache Software Foundation. Apache Cayenne, Cayenne, Apache, the Apache logo, and the Apache Cayenne project logo are trademarks of The Apache Software Foundation.
             <a href="https://privacy.apache.org/policies/privacy-policy-public.html">Privacy policy</a>.
-            <img class="d-block  mx-auto mt-2" src="/img/logo_mono-3302daa3cf.svg" alt="Apache Cayenne" />
+            <img class="d-block  mx-auto mt-2" src="/img/logo_mono.svg" alt="Apache Cayenne" />
         </p>
         <p class="copy xsmall text-center mx-auto">
             <a href="https://www.apache.org/">Foundation</a> |

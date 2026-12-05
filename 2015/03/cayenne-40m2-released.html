@@ -3,18 +3,18 @@
     <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1.3">
-        <link rel="apple-touch-icon" sizes="180x180" href="/img/favicon/apple-touch-icon-04cb17e028.png">
-        <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon/favicon-32x32-12431ee8eb.png">
-        <link rel="icon" type="image/png" sizes="16x16" href="/img/favicon/favicon-16x16-4f316e4d55.png">
-        <link rel="manifest" href="/img/favicon/manifest-65e6aaa49e.json">
-        <link rel="mask-icon" href="/img/favicon/safari-pinned-tab-558c1991b1.svg" color="#dc5656">
-        <link rel="shortcut icon" href="/img/favicon/favicon-6cef91375b.ico">
+        <link rel="apple-touch-icon" sizes="180x180" href="/img/favicon/apple-touch-icon.png">
+        <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon/favicon-32x32.png">
+        <link rel="icon" type="image/png" sizes="16x16" href="/img/favicon/favicon-16x16.png">
+        <link rel="manifest" href="/img/favicon/manifest.json">
+        <link rel="mask-icon" href="/img/favicon/safari-pinned-tab.svg" color="#dc5656">
+        <link rel="shortcut icon" href="/img/favicon/favicon.ico">
         <meta name="msapplication-TileColor" content="#ffffff">
-        <meta name="msapplication-TileImage" content="/img/favicon/mstile-144x144-34e7696278.png">
-        <meta name="msapplication-config" content="/img/favicon/browserconfig-82ff158058.xml">
+        <meta name="msapplication-TileImage" content="/img/favicon/mstile-144x144.png">
+        <meta name="msapplication-config" content="/img/favicon/browserconfig.xml">
         <meta name="theme-color" content="#ffffff">
-        <link rel="stylesheet" href="https://cayenne.apache.org/css/styles-48eeb4a134.css"/>
-        <script src="https://cayenne.apache.org/js/bundle-c0e6356367.js"></script>
+        <link rel="stylesheet" href="https://cayenne.apache.org/css/styles.48aaedc6ee713164e69bd8adee2f49126ef2b6786cfae89841509fca25c77d1e.css"/>
+        <script src="https://cayenne.apache.org/js/bundle.288670bfe40b1ea7f8c79a6a102c845643190ce55475cff5529e032f3c22a47f.js"></script>
         <script src="https://www.apachecon.com/event-images/snippet.js"></script>
         <title>Cayenne 4.0 Milestone 2 Released &middot; Apache Cayenne</title>
     </head>
@@ -27,7 +27,7 @@
       <ul class="breadcrumb breadcrumb-sm breadcrumb-dark  container  mb-0">
         <li class="breadcrumb-item dropdown">
           <a class="dropdown-toggle  text-nowrap  pr-1" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
-            <img class="mw-15px  mr-1" src="/img/feather-641aa69d09.svg" />Apache Software Foundation</a>
+            <img class="mw-15px  mr-1" src="/img/feather.svg" />Apache Software Foundation</a>
           <div class="dropdown-menu rounded-0" aria-labelledby="navbarDropdown">
             <a class="dropdown-item" href="https://www.apache.org">Apache Homepage</a>
             <a class="dropdown-item" href="https://www.apache.org/licenses/">License</a>
@@ -43,7 +43,7 @@
     <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
       <div class="container">
         <a class="navbar-brand" href="https://cayenne.apache.org/">
-           <img src="/img/logo_mono_full-d7a19eef61.svg" alt="Apache Cayenne" />
+           <img src="/img/logo_mono_full.svg" alt="Apache Cayenne" />
         </a>
         <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#mainMenu" aria-controls="mainMenu" aria-expanded="false" aria-label="Toggle navigation">
           <span class="navbar-toggler-icon"></span>
@@ -68,12 +68,12 @@
           <ul class="navbar-nav  flex-row justify-content-center  mt-2 mt-lg-0 mb-2 mb-lg-0 " id="social-links-menu">
             <li class="nav-item  d-flex">
               <a class="nav-link  d-flex justify-content-center align-items-center" href="https://github.com/apache/cayenne">
-                <img src="/img/icon_octocat_stars-c24dac94b8.svg" alt="GitHub" />
+                <img src="/img/icon_octocat_stars.svg" alt="GitHub" />
               </a>
             </li>
             <li class="nav-item  d-flex">
               <a class="nav-link  d-flex justify-content-center align-items-center" href="https://twitter.com/ApacheCayenne">
-                <img src="/img/icon_twitter-220a129d14.svg" alt="Twitter" />
+                <img src="/img/icon_twitter.svg" alt="Twitter" />
               </a>
             </li>
           </ul>
@@ -97,10 +97,10 @@
 <div class="pb-3"><!-- gap 3rem --></div>
 <h3 id="fluent-type-safe-query-api">Fluent Type-Safe Query API</h3>
 <p>Cayenne now provides a set of new fluent query classes: ObjectSelect, SQLSelect, SelectById. More will be coming in the future releases. Here is a simple example of a query selecting a single object by a given criteria:</p>
-<div class="highlight"><pre style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4"><code class="language-java" data-lang="java">Artist a <span style="color:#f92672">=</span> ObjectSelect
-    <span style="color:#f92672">.</span><span style="color:#a6e22e">query</span><span style="color:#f92672">(</span>Artist<span style="color:#f92672">.</span><span style="color:#a6e22e">class</span><span style="color:#f92672">)</span>
-    <span style="color:#f92672">.</span><span style="color:#a6e22e">where</span><span style="color:#f92672">(</span>Artist<span style="color:#f92672">.</span><span style="color:#a6e22e">NAME</span><span style="color:#f92672">.</span><span style="color:#a6e22e">eq</span><span style="color:#f92672">(</span><span style="color:#e6db74">&#34;Picasso&#34;</span><span style="color:#f92672">))</span>
-    <span style="color:#f92672">.</span><span style="color:#a6e22e">selectOne</span><span style="color:#f92672">(</span>context<span style="color:#f92672">);</span></code></pre></div>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-java" data-lang="java"><span style="display:flex;"><span>Artist a <span style="color:#f92672">=</span> ObjectSelect
+</span></span><span style="display:flex;"><span>    .<span style="color:#a6e22e">query</span>(Artist.<span style="color:#a6e22e">class</span>)
+</span></span><span style="display:flex;"><span>    .<span style="color:#a6e22e">where</span>(Artist.<span style="color:#a6e22e">NAME</span>.<span style="color:#a6e22e">eq</span>(<span style="color:#e6db74">&#34;Picasso&#34;</span>))
+</span></span><span style="display:flex;"><span>    .<span style="color:#a6e22e">selectOne</span>(context);</span></span></code></pre></div>
 <p>A related addition is positional bindings in Expression, SQLTemplate and the new query classes. Using the new API you&rsquo;ll avoid boilerplate in the most-commonly written Cayenne code, all this with full support for generics and type safety. The &ldquo;old&rdquo; style of bean-like queries (SelectQuery) is still supported.</p>
 <div class="pb-3"><!-- gap 3rem --></div>
 <h3 id="powerful-automated-workflow-with-cdbimport">Powerful Automated Workflow with &lsquo;cdbimport&rsquo;</h3>
@@ -412,7 +412,7 @@ Module module = new Module() {
         <p class="copy xsmall text-center  mw-75 mx-auto mb-0">
             Copyright © 2001-2026 Apache Software Foundation. Apache Cayenne, Cayenne, Apache, the Apache logo, and the Apache Cayenne project logo are trademarks of The Apache Software Foundation.
             <a href="https://privacy.apache.org/policies/privacy-policy-public.html">Privacy policy</a>.
-            <img class="d-block  mx-auto mt-2" src="/img/logo_mono-3302daa3cf.svg" alt="Apache Cayenne" />
+            <img class="d-block  mx-auto mt-2" src="/img/logo_mono.svg" alt="Apache Cayenne" />
         </p>
         <p class="copy xsmall text-center mx-auto">
             <a href="https://www.apache.org/">Foundation</a> |
