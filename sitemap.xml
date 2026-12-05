@@ -59,9 +59,6 @@
     <loc>https://cayenne.apache.org/docs/5.0/cayenne-guide/cayenne-project/</loc>
   </url>
   <url>
-    <loc>https://cayenne.apache.org/success-stories.html</loc>
-  </url>
-  <url>
     <loc>https://cayenne.apache.org/docs/3.1/getting-started-rop/</loc>
   </url>
   <url>
@@ -509,28 +506,19 @@
     <loc>https://cayenne.apache.org/legacy/legacy-docs/</loc>
   </url>
   <url>
-    <loc>https://cayenne.apache.org/contributors.html</loc>
+    <loc>https://cayenne.apache.org/collaboration/</loc>
   </url>
   <url>
-    <loc>https://cayenne.apache.org/database-support.html</loc>
+    <loc>https://cayenne.apache.org/contributors.html</loc>
   </url>
   <url>
     <loc>https://cayenne.apache.org/dev/</loc>
   </url>
   <url>
+    <loc>https://cayenne.apache.org/docs/</loc>
+  </url>
+  <url>
     <loc>https://cayenne.apache.org/how-can-i-help.html</loc>
-  </url>
-  <url>
-    <loc>https://cayenne.apache.org/legacy-ant-build.html</loc>
-  </url>
-  <url>
-    <loc>https://cayenne.apache.org/legacy-ant-unit-tests.html</loc>
-  </url>
-  <url>
-    <loc>https://cayenne.apache.org/legacy-eclipse.html</loc>
-  </url>
-  <url>
-    <loc>https://cayenne.apache.org/release-guide-2.0.html</loc>
   </url>
   <url>
     <loc>https://cayenne.apache.org/mailing-lists.html</loc>

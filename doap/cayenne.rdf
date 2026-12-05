@@ -41,7 +41,7 @@
         <category rdf:resource="http://projects.apache.org/category/web-framework" />
         <release>
             <Version>
-                <name>Beta</name>
+                <name>Release Candidate</name>
                 <created>2026-11-04</created>
                 <revision>5.0-RC1</revision>
             </Version>
@@ -53,13 +53,13 @@
             </Version>
         </release><release>
             <Version>
-                <name>Stable</name>
+                <name>Legacy</name>
                 <created>2021-12-24</created>
                 <revision>4.1.1</revision>
             </Version>
         </release><release>
             <Version>
-                <name>Aging</name>
+                <name>Legacy</name>
                 <created>2023-03-02</created>
                 <revision>4.0.3</revision>
             </Version>

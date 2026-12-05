@@ -13,15 +13,10 @@
         <meta name="msapplication-TileImage" content="/img/favicon/mstile-144x144-34e7696278.png">
         <meta name="msapplication-config" content="/img/favicon/browserconfig-82ff158058.xml">
         <meta name="theme-color" content="#ffffff">
-        <link rel="stylesheet" href="https://cayenne.apache.org/css/styles-9ee2e6e330.css"/>
+        <link rel="stylesheet" href="https://cayenne.apache.org/css/styles-48eeb4a134.css"/>
         <script src="https://cayenne.apache.org/js/bundle-c0e6356367.js"></script>
-        <script src="https://www.apachecon.com/event-images/snippet.js"></script>
-        <title>Database Support &middot; Apache Cayenne</title>
-    </head>
-    <body>
-
-
-
+        <title>Apache Cayenne</title>
+    </head><body data-spy="scroll" data-target=".toc-side" class="cd-head">
 <header class="page-header">
     <nav id="topbar" class="bg-dark" aria-label="breadcrumb" role="navigation">
       <ul class="breadcrumb breadcrumb-sm breadcrumb-dark  container  mb-0">
@@ -57,7 +52,7 @@
             </li>
             
             <li class="nav-item">
-              <a class="nav-link" href="/docs/4.2/getting-started-guide/">DOCUMENTATION</a>
+              <a class="nav-link" href="/docs/5.0/getting-started-guide/">DOCUMENTATION</a>
             </li>
             
             <li class="nav-item">
@@ -85,139 +80,79 @@
 
 
 
-    <main class="container  py-5">
-        <section>
-            <article>
-                <h1 class="text-center">Database Support</h1>
-                <p>This page provides useful information about JDBC driver settings for various database.
-    All databases below have custom Cayenne DbAdapters and are automatically recognized by Cayenne AutoAdapter.</p>
-<table id="db-support" class="table table-bordered">
-    <thead>
-    <tr>
-        <th>Database</th>
-        <th>Driver Name</th>
-        <th>Sample URL</th>
-        <th>Notes</th>
-    </tr>
-    </thead>
-    <tbody>
-    <tr>
-        <td><a href="https://www.ibm.com/db2/">DB2</a></td>
-        <td>com.ibm.db2.jcc.DB2Driver</td>
-        <td>jdbc:db2://127.0.0.1:50000/dbname</td>
-        <td>&nbsp;</td>
-    </tr>
-    <tr>
-        <td><a href="https://db.apache.org/derby/">Derby</a></td>
-        <td>org.apache.derby.jdbc.ClientDriver</td>
-        <td>jdbc:derby://127.0.0.1/testdb</td>
-        <td>client/server</td>
-    </tr>
-    <tr>
-        <td>&nbsp;</td>
-        <td>org.apache.derby.jdbc.EmbeddedDriver</td>
-        <td>jdbc:derby:path-to-db-dir;create=true</td>
-        <td>embedded</td>
-    </tr>
-    <tr>
-        <td><a href="https://www.frontbase.com/">FrontBase</a></td>
-        <td>jdbc.FrontBase.FBJDriver</td>
-        <td>jdbc:FrontBase://127.0.0.1/dbname</td>
-        <td>&nbsp;</td>
-    </tr>
-    <tr>
-        <td><a href="https://hsqldb.org/">HSQLDB</a></td>
-        <td>org.hsqldb.jdbcDriver</td>
-        <td>jdbc:hsqldb:hsql://127.0.0.1</td>
-        <td>client/server</td>
-    </tr>
-    <tr>
-        <td>&nbsp;</td>
-        <td>&nbsp;</td>
-        <td>jdbc:hsqldb:file:/path-to-hsql-db-files</td>
-        <td>embedded</td>
-    </tr>
-    <tr>
-        <td><a href="https://www.h2database.com/">H2</a></td>
-        <td>org.h2.Driver</td>
-        <td>jdbc:h2:mem:myTestMem;MVCC=TRUE</td>
-        <td>embedded in-memory</td>
-    </tr>
-    <tr>
-        <td><a href="https://www.ingres.com/products/ingres-database.php">Ingres</a></td>
-        <td>com.ingres.jdbc.IngresDriver</td>
-        <td>jdbc:ingres://127.0.0.1:II7/dbname</td>
-        <td>&nbsp;</td>
-    </tr>
-    <tr>
-        <td><a href="https://www.mysql.com/">MySQL</a></td>
-        <td>com.mysql.jdbc.Driver</td>
-        <td>jdbc:mysql://127.0.0.1/dbname</td>
-        <td>&nbsp;</td>
-    </tr>
-    <tr>
-        <td><a href="https://www.openbase.com">OpenBase</a></td>
-        <td>com.openbase.jdbc.ObDriver</td>
-        <td>jdbc:openbase://127.0.0.1/dbname</td>
-        <td>&nbsp;</td>
-    </tr>
-    <tr>
-        <td><a href="https://www.oracle.com/">Oracle</a></td>
-        <td>oracle.jdbc.driver.OracleDriver</td>
-        <td>jdbc:oracle:thin:@//127.0.0.1:1521/dbname</td>
-        <td>&nbsp;</td>
-    </tr>
-    <tr>
-        <td><a href="https://www.postgresql.org/">PostgreSQL</a></td>
-        <td>org.postgresql.Driver</td>
-        <td>jdbc:postgresql://127.0.0.1:5432/dbname</td>
-        <td>&nbsp;</td>
-    </tr>
-    <tr>
-        <td><a href="https://www.sqlite.org/">SQLite 3.*</a></td>
-        <td>org.sqlite.JDBC</td>
-        <td>jdbc:sqlite:path_to_dbfile</td>
-        <td>driver from zentus.com</td>
-    </tr>
-    <tr>
-        <td><a href="https://www.microsoft.com/sqlserver">SQLServer</a></td>
-        <td>
-            <a href="https://msdn.microsoft.com/en-us/data/aa937724.aspx">com.microsoft.sqlserver.jdbc.SQLServerDriver</a>
-        </td>
-        <td>jdbc:sqlserver://127.0.0.1;databaseName=dbname</td>
-        <td>Microsoft Driver</td>
-    </tr>
-    <tr>
-        <td>&nbsp;</td>
-        <td>com.microsoft.jdbc.sqlserver.SQLServerDriver</td>
-        <td>jdbc:microsoft:sqlserver://127.0.0.1;databaseName=dbname;SelectMethod=cursor</td>
-        <td>Microsoft Driver, SQL Server prior to 2005</td>
-    </tr>
-    <tr>
-        <td>&nbsp;</td>
-        <td>net.sourceforge.jtds.jdbc.Driver</td>
-        <td>jdbc:jtds:sqlserver://127.0.0.1:5000/dbname</td>
-        <td><a href="https://jtds.sourceforge.net/">jTDS Driver</a></td>
-    </tr>
-    <tr>
-        <td><a href="https://www.sybase.com/">Sybase</a></td>
-        <td>com.sybase.jdbc3.jdbc.SybDriver</td>
-        <td>jdbc:sybase:Tds:127.0.0.1:5000/dbname</td>
-        <td>Sybase driver</td>
-    </tr>
-    <tr>
-        <td>&nbsp;</td>
-        <td>net.sourceforge.jtds.jdbc.Driver</td>
-        <td>jdbc:jtds:sybase://127.0.0.1:5000/dbname;useLOBs=false;TDS=4.2</td>
-        <td><a href="https://jtds.sourceforge.net/">jTDS Driver</a></td>
-    </tr>
-    </tbody>
-</table>
-            </article>
-        </section>
-    </main> 
+
+
+    
+
+
+
+
+
+<main>
+    <div class="cd-top-sidebar  bb">
+        <div class="container">
+            <div class="row no-gutters">
+                
+                <div class="col-12 col-lg-4 col-xl-3  br  cd-sidebar1">
+                    <ul class="nav" role="tablist">
+                        <li class="nav-item dropdown mw-100">
+                            <a class="nav-link dropdown-toggle text-truncate" data-toggle="dropdown" href="#" role="button" aria-haspopup="true" aria-expanded="false">
+                                Cayenne Version 5.0
+                            </a>
+                            <div class="dropdown-menu">
+                                <a class="dropdown-item" href="/docs/5.0/getting-started-guide/">Version 5.0 (Release Candidate)</a><a class="dropdown-item" href="/docs/4.2/getting-started-guide/">Version 4.2 (Stable)</a>
+                                <div class="dropdown-divider"></div>
+                                <a class="dropdown-item" href="/legacy/legacy-docs/">Legacy versions</a>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-12 col-lg-8 col-xl-9">  </div>
+            </div>
+        </div>
+    </div>
+    <div class="container">
+        <div class="row no-gutters  ">
+            <div class="col-12 col-lg-4 col-xl-3  br  py-2  bg-gray-100  cd-sidebar">
+                <div class="tab-content" id="cd-docs-nav">
+                    
+                    <div class="cd-toc-item">
+                        
+                            <a class="cd-toc-link" href="/docs/5.0/getting-started-guide/">Getting Started</a>
+                        
+                    </div>
+                    
+                    <div class="cd-toc-item">
+                        
+                            <a class="cd-toc-link" href="/docs/5.0/cayenne-guide/">Cayenne Guide</a>
+                        
+                    </div>
+                    
+                    <div class="cd-toc-item">
+                        
+                        
+                        <a class="cd-toc-link" href="/docs/5.0/api/">JavaDoc</a></div>
+                </div>
+            </div>
+            
+            <div class="col-12 col-lg-8 col-xl-9  py-3 pl-lg-5  cd-content">
+
+
+                <article>
+                    <header>
+                        <h1></h1>
+                    </header>
+                    <section>
+                        
+                    </section>
+                </article>
+
 
 <img referrerpolicy="no-referrer-when-downgrade" src="https://static.scarf.sh/a.png?x-pxid=5c836e39-be6b-4a21-a946-a97b5b69f172" />
+	        </div>
+	    </div>
+	</div>
+</main>
 
 <footer class="bg-dark">
     <div class="footer-nav container  text-center text-lg-left  pb-3">
@@ -233,10 +168,6 @@
                     
                     <li>
                         <a href="/download/">Download</a>
-                    </li>
-                    
-                    <li>
-                        <a href="/success-stories.html">Success Stories</a>
                     </li>
                     
                     <li>
