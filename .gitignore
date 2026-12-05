@@ -9,3 +9,4 @@ src/main/assets/node_modules
 src/main/site/static/js
 src/main/site/static/css
 src/main/site/static/img
+.hugo_build.lock
