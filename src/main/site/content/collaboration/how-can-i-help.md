@@ -22,6 +22,4 @@ If you want to contribute to Cayenne, first you should subscribe
 to the [developer mailing list](mailing-lists.html) to see what issues are discussed and to
 communicate with the project team.
 
-Next, clone the git source and make your changes. You can submit a patch in standard diff format and attach it to our Jira task tracker, or more easily you can use [github](https://github.com/apache/cayenne) to fork the project and submit a [Pull Request](https://help.github.com/articles/using-pull-requests/).
-
-Don't forget to also raise your issue on the Cayenne mailing list or make a ticket in Jira, since we may not notice your pull request.
+Next, fork the project on [GitHub](https://github.com/apache/cayenne), make your changes, and submit a [pull request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request-from-a-fork).
