@@ -22,7 +22,7 @@ Then open http://localhost:3000. Any changes to the site sources show up in the 
 To publish a new version just run Maven with `publish` profile. This will build a production version of the site (with cayenne.apache.org base URL) and push commit into `asf-site` branch that will be synced with actual site content location:
     
 ```
-mvn -Ppublish -Dmsg="commit message describing site changes"
+mvn -Ppublish
 ```
     
 That's all, so be careful and review your changes before publishing (also don't forget to check them after).

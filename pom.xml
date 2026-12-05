@@ -83,11 +83,15 @@
 
     <!--
     By default mvn will start Hugo dev server with live reload.
-    Use `mvn -Ppublish -Dmsg="commit message"` to build and publish production version of site.
+    Use `mvn -Ppublish` to build and publish production version of site.
     -->
     <profiles>
         <profile>
             <id>publish</id>
+            <properties>
+                <!-- "asf-site" commit message. The actual changes are described by the commits to "master" -->
+                <msg>publishing site</msg>
+            </properties>
             <build>
                 <plugins>
                     <!-- Production build of the site instead of the dev server -->
@@ -107,29 +111,6 @@
                                         <argument>--baseURL</argument>
                                         <argument>${prod.host}</argument>
                                     </arguments>
-                                </configuration>
-                            </execution>
-                        </executions>
-                    </plugin>
-                    <!-- Require commit message parameter -->
-                    <plugin>
-                        <groupId>org.apache.maven.plugins</groupId>
-                        <artifactId>maven-enforcer-plugin</artifactId>
-                        <version>3.4.1</version>
-                        <executions>
-                            <execution>
-                                <id>enforce-property</id>
-                                <goals>
-                                    <goal>enforce</goal>
-                                </goals>
-                                <configuration>
-                                    <rules>
-                                        <requireProperty>
-                                            <property>msg</property>
-                                            <message>Please specify a commit message for publishing the website (-Dmsg="...")</message>
-                                        </requireProperty>
-                                    </rules>
-                                    <fail>true</fail>
                                 </configuration>
                             </execution>
                         </executions>
