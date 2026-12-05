@@ -1,6 +1,5 @@
 ---
 title: Why Cayenne?
-menu: about
 menu:   
     footer:
         parent: about
