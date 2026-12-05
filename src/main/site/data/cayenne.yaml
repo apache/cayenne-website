@@ -37,8 +37,8 @@ releases:
 
   - version: "4.2"
     latestRevision: "4.2.3"
-    type: "Legacy"
-    description: "Legacy release"
+    type: "Stable"
+    description: "Latest stable release"
     date: "2025-11-19"
     docs: true
     downloadable: true
