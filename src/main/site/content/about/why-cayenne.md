@@ -16,7 +16,7 @@ Cayenne allows a programmer to work only with Java objects abstracted from
 the database.  Here are just a few benefits of the Cayenne approach to
 persistence:
 
-* Portability between almost any [database](/database-support.html)
+* Portability between almost any database
  that has a JDBC driver without changing a single line of code in your
 application.
 * No knowledge of SQL is required (while it still can be helpful).
