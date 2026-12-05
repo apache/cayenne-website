@@ -25,7 +25,7 @@
 releases:
   - version: "5.0"
     latestRevision: "5.0-RC1"
-    type: "Beta"
+    type: "Release Candidate"
     description: "Release candidate"
     date: "2026-11-04"
     docs: true
@@ -51,7 +51,7 @@ releases:
     type: "Legacy"                            # arbitrary type (Alpha for milestones, Beta, Stable, Aging and Legacy)
     description: "Legacy release"            # some general comment
     date: "2021-12-24"                        # release date
-    docs: true                                # this version is visible in Docs section
+    docs: false                                # shown in the Docs version menu; otherwise listed on the legacy docs page
     downloadable: false                       # this version is visible in Download section, also see "customLink" attribute
     jdk: 1.8                                  # min supported Java version
     newRepoLayout: true                       # flags affects links to the release notes and upgrade
@@ -65,7 +65,7 @@ releases:
     type: "Legacy"
     description: "Legacy release"
     date: "2023-03-02"
-    docs: true
+    docs: false
     downloadable: false
     jdk: 1.7
     newRepoLayout: true
@@ -76,7 +76,7 @@ releases:
     description: "Legacy release"
     type: "Legacy"
     date: "2018-07-23"
-    docs: true
+    docs: false
     downloadable: false
     jdk: 1.5
     javaDoc: "offline"

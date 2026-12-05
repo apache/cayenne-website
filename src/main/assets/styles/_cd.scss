@@ -25,6 +25,28 @@
 		}
 	}
 
+	// Legacy docs have no top sidebar (version menu)
+	.cd-head.cd-legacy {
+		@include media-breakpoint-up(lg) {
+			padding-top: $topbar-navbar-height;
+
+			#cd-docs-nav {
+				top: $topbar-navbar-height + 2;
+				max-height: calc(100vh - #{$topbar-navbar-height + 2});
+			}
+
+			.cd-content {
+				h1, h2, h3, h4, h5, h6,
+				.h1, .h2, .h3, .h4, .h5, .h6 {
+					&:before {
+						height: $topbar-navbar-height + 1;
+						margin-top: -#{$topbar-navbar-height + 1};
+					}
+				}
+			}
+		}
+	}
+
 	// TOP SIDEBAR
 	.cd-top-sidebar {
 		background: $body-bg;

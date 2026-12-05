@@ -9,6 +9,7 @@
     {{ $docId = index $urlComponents 3 }}
 {{ end }}
 {{ $currentPageURL := .RelPermalink }}
+{{ $isLegacy := not (where (where $.Site.Data.cayenne.releases "version" $docVersion) "docs" true) }}
 
 
 {{- range where $.Site.Data.cayenne.releases "docs" true -}}
@@ -27,6 +28,7 @@
 {{ $urlByVersion := $.Scratch.Get "indexUrlByVersion" }}
 
 <main>
+    {{- if not $isLegacy }}
     <div class="cd-top-sidebar  bb">
         <div class="container">
             <div class="row no-gutters">
@@ -42,6 +44,8 @@
                                 {{- $ver := .version -}}
                                 <a class="dropdown-item" href="{{ index $urlByVersion $ver }}">Version {{ $ver }} ({{ .type }})</a>
                                 {{- end }}
+                                <div class="dropdown-divider"></div>
+                                <a class="dropdown-item" href="/legacy/legacy-docs/">Legacy versions</a>
                             </div>
                         </li>
                     </ul>
@@ -50,6 +54,7 @@
             </div>
         </div>
     </div>
+    {{- end }}
     <div class="container">
         <div class="row no-gutters  ">
             <div class="col-12 col-lg-4 col-xl-3  br  py-2  bg-gray-100  cd-sidebar">
@@ -90,3 +95,8 @@
             </div>
             <!-- Main -->
             <div class="col-12 col-lg-8 col-xl-9  py-3 pl-lg-5  cd-content">
+            {{- if $isLegacy }}
+                <div class="alert alert-warning" role="alert">
+                    This is documentation for Cayenne {{ $docVersion }}, an old release that is no longer maintained.
+                </div>
+            {{- end }}

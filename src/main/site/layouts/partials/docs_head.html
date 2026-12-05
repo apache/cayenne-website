@@ -21,4 +21,8 @@
         <title>{{ .Site.Title }}</title>
         {{- end }}
     </head>
-    <body {{ if not (eq .Params.cayenneNoToc true) }}data-spy="scroll" data-target=".toc-side"{{ end }} class="cd-head">
+{{- $headVersion := "" -}}
+{{- $headUrlParts := split .RelPermalink "/" -}}
+{{- if and (isset $headUrlParts 3) (eq (index $headUrlParts 1) "docs") }}{{ $headVersion = index $headUrlParts 2 }}{{ end -}}
+{{- $headLegacy := and (ne $headVersion "") (not (where (where $.Site.Data.cayenne.releases "version" $headVersion) "docs" true)) -}}
+    <body {{ if not (eq .Params.cayenneNoToc true) }}data-spy="scroll" data-target=".toc-side"{{ end }} class="cd-head{{ if $headLegacy }} cd-legacy{{ end }}">
