@@ -44,14 +44,6 @@ modeler saves to XML-based files, which can be hand-edited if needed.
 
 Also here are a few things that set Cayenne apart from other ORM products:
 
-* Cayenne can also work in three tier (ROP) mode where multiple clients
-connect to the data source not via JDBC but through a remote Cayenne
-controlled service.  This gives much greater control over centralized
-validation, caching and a seamless persistence of objects from the server
-through to the clients.  The clients might themselves be web servers
-delivering a distributed load balancing web farm or a rich GUI client such
-as a desktop Swing/SWT application.
-
 * A persistent object doesn't have to be of a class known at compile time.
 Instead Cayenne can use a generic class with mapping defined dynamically in
 runtime (all without any bytecode manipulation).
