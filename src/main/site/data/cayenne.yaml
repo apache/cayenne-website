@@ -37,8 +37,8 @@ releases:
 
   - version: "4.2"
     latestRevision: "4.2.3"
-    type: "Stable"
-    description: "Latest stable release"
+    type: "Legacy"
+    description: "Legacy release"
     date: "2025-11-19"
     docs: true
     downloadable: true
@@ -48,11 +48,11 @@ releases:
 
   - version: "4.1"                            # major version
     latestRevision: "4.1.1"                   # exact latest version
-    type: "Stable"                            # arbitrary type (Alpha for milestones, Beta, Stable, Aging and Legacy)
-    description: "Previous stable release"    # some general comment
+    type: "Legacy"                            # arbitrary type (Alpha for milestones, Beta, Stable, Aging and Legacy)
+    description: "Legacy release"            # some general comment
     date: "2021-12-24"                        # release date
     docs: true                                # this version is visible in Docs section
-    downloadable: true                        # this version is visible in Download section, also see "customLink" attribute
+    downloadable: false                       # this version is visible in Download section, also see "customLink" attribute
     jdk: 1.8                                  # min supported Java version
     newRepoLayout: true                       # flags affects links to the release notes and upgrade
     javaDoc: "no-index"                       # "no" - no JavaDocs at all,
@@ -62,11 +62,11 @@ releases:
 
   - version: "4.0"
     latestRevision: "4.0.3"
-    type: "Aging"
-    description: "Aging stable release"
+    type: "Legacy"
+    description: "Legacy release"
     date: "2023-03-02"
     docs: true
-    downloadable: true
+    downloadable: false
     jdk: 1.7
     newRepoLayout: true
     javaDoc: "no-index"
@@ -77,7 +77,7 @@ releases:
     type: "Legacy"
     date: "2018-07-23"
     docs: true
-    downloadable: true
+    downloadable: false
     jdk: 1.5
     javaDoc: "offline"
 
