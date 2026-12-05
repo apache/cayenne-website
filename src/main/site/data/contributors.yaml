@@ -18,169 +18,114 @@
 #
 
 #
-# List of Cayenne contributors, used on /contributors.html page.
+# Apache Cayenne committers and PMC members, used on /contributors.html page.
+# Source of truth: https://whimsy.apache.org/roster/committee/cayenne
 #
+# "website" field may contain markdown
 contributors:
-  - name: "Andrus Adamchik"
+  - name: "Adamchik, Andrus"
     role: "PMC"
-    email: "aadamchik at apache dot org"
-    # markdown can be used in "website" field
-    website: "[http://adamchik.org](http://adamchik.org) (personal) [http://objectstyle.com](http://objectstyle.com) (business)"
-    active: true
+    apache_id: "aadamchik"
+    website: "[https://objectstyle.com](https://objectstyle.com)"
 
-  - name: "Cris Daniluk"
+  - name: "Bulatski, Arseni"
     role: "Committer"
-    email: "cdaniluk at apache dot org"
-    website: 
-    active: true
-    
-  - name: "Bill Dudney"
+    apache_id: "abulatski"
+
+  - name: "Daniluk, Cris"
+    role: "Committer"
+    apache_id: "cdaniluk"
+
+  - name: "Doll, Jurgen"
+    role: "Committer"
+    apache_id: "jdoll"
+
+  - name: "Dudney, Bill"
     role: "PMC"
-    email: "bdudney at apache dot org"
-    website:
-    active: true
-    
-  - name: "Malcolm Edgar"
+    apache_id: "bdudney"
+
+  - name: "Edgar, Malcolm"
     role: "Committer"
-    email: "medgar at apache dot org"
-    website: 
-    active: true
- 
-  - name: "Michael Gentry"
+    apache_id: "medgar"
+
+  - name: "Gentry, Michael"
     role: "PMC, Chair"
-    email: "mgentry at apache dot org"
-    website: 
-    active: true
+    apache_id: "mgentry"
 
-  - name: "Tore Halset"
+  - name: "Halset, Tore"
     role: "Committer"
-    email: "torehalset at apache dot org"
-    website: 
-    active: true
+    apache_id: "torehalset"
 
-  - name: "John Huss"
+  - name: "Hoffstaette, Holger"
+
+  - name: "Huss, John"
     role: "PMC"
-    email: "johnthuss at apache dot org"
-    website: 
-    active: true
+    apache_id: "johnthuss"
 
-  - name: "Dzmitry Kazimirchyk"
+  - name: "Kazimirchyk, Dzmitry"
     role: "Committer"
-    email: "dkazimirchyk at apache dot org"
-    website: 
-    active: true
+    apache_id: "dkazimirchyk"
 
-  - name: "Xenia Khailenka"
+  - name: "Khailenka, Xenia"
     role: "Committer"
-    email: "kseniak at apache dot org"
-    website: 
-    active: true
+    apache_id: "kseniak"
 
-  - name: "Mike Kienenberger"
+  - name: "Kienenberger, Mike"
     role: "PMC"
-    email: "mkienenb at apache dot org"
-    website: 
-    active: true
+    apache_id: "mkienenb"
 
-  - name: "Kevin Menard"
+  - name: "Kolbachev, Savva"
     role: "PMC"
-    email: "kmenard at apache dot org"
-    website: "[http://www.servprise.com/](http://www.servprise.com/)"
-    active: true
+    apache_id: "skolbachev"
 
-  - name: "Aristedes Maniatis"
+  - name: "Kolonitsky, Alex"
+    role: "Committer"
+    apache_id: "kolonitsky"
+
+  - name: "Lindesay, Andrew"
+    role: "Committer"
+    apache_id: "apl"
+
+  - name: "Maniatis, Aristedes"
     role: "PMC"
-    email: "amaniatis at apache dot org"
-    website: "[http://www.ish.com.au](http://www.ish.com.au)"
-    active: true
+    apache_id: "amaniatis"
+    website: "[https://ish.com.au](https://ish.com.au)"
 
-  - name: "Andrey Razumovsky"
-    role: "Committer"
-    email: "andrey at apache dot org"
-    website: 
-    active: true
-
-  - name: "Andriy Shapochka"
-    role: "Committer"
-    email: "ashapochka at apache dot org"
-    website: 
-    active: true
-
-  - name: "Olga Tkachova"
-    role: "Committer"
-    email: "oltka at apache dot org"
-    website:
-    active: true 
-
-  - name: "Robert Zeigler"
-    role: "Committer"
-    email: "robertdzeigler at apache dot org"
-    website: 
-    active: true
-
-  - name: "Evgeny Ryabitskiy"
-    role: "Committer"
-    email: "evgeny at apache dot org"
-    website: "[http://www.diasoft.ru/](http://www.diasoft.ru/)"
-    active: true
-
-  - name: "Andrew Lindesay"
-    role: "Committer"
-    email: "apl at apache dot org"
-    website: 
-    active: true
-
-  - name: "Alex Kolonitsky"
-    role: "Committer"
-    email: "kolonitsky at apache dot org "
-    website: 
-    active: true
-    
-  - name: "Savva Kolbachev"
+  - name: "Menard, Kevin"
     role: "PMC"
-    email: "skolbachev at apache dot org"
-    website: 
-    active: true
-    
-  - name: "Nikita Timofeev"
-    role: "PMC"
-    email: "ntimofeev at apache dot org"
-    website:
-    active: true 
-    
-  - name: "Arseni Bulatski"
+    apache_id: "kmenard"
+
+  - name: "Miskell, Craig"
+
+  - name: "Razumovsky, Andrey"
     role: "Committer"
-    email: "abulatski at apache dot org "
-    website: 
-    active: true
+    apache_id: "andrey"
 
-### Inactive commiters
-    
-  - name: "Holger Hoffstaette"
-    role: 
-    email: "holger at wizards dot de"
-    website: 
-    active: false  
- 
-  - name: "Craig Miskell"
-    role: 
-    email: 
-    website:
-    active: false  
-    
-  - name: "Michael Shengaout"
-    role: 
-    email: "mshenga at pobox dot org"
-    website: "[http://reusablesoftwarecomponents.com](http://reusablesoftwarecomponents.com)"
-    active: false 
+  - name: "Ryabitskiy, Evgeny"
+    role: "Committer"
+    apache_id: "evgeny"
+    website: "[https://www.diasoft.ru](https://www.diasoft.ru)"
 
-  - name: "Eric Schneider"
-    role: 
-    email: "eric at centralparksoftware dot com"
-    website: "[http://www.centralparksoftware.com/](http://www.centralparksoftware.com/)"
-    active: false
+  - name: "Schneider, Eric"
 
-other:
-  - name: "jianingwang"
-    org: "Tencent's XuanWu Lab"
-    comment: "Found and reported XXE Vulnerability in Cayenne Modeler"
+  - name: "Shapochka, Andriy"
+    role: "Committer"
+    apache_id: "ashapochka"
+
+  - name: "Shengaout, Michael"
+
+  - name: "Thordarson, Hugi"
+    role: "Committer"
+    apache_id: "hugi"
+
+  - name: "Timofeev, Nikita"
+    role: "PMC"
+    apache_id: "ntimofeev"
+
+  - name: "Tkachova, Olga"
+    role: "Committer"
+    apache_id: "oltka"
+
+  - name: "Zeigler, Robert"
+    role: "Committer"
+    apache_id: "robertdzeigler"
