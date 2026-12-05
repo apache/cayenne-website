@@ -14,7 +14,6 @@ aliases:
 
 * [Cayenne user mailing list](/mailing-lists.html) is a place to get help from the Cayenne community and discuss general Cayenne topics. 
 Subscription is required to post messages and participate in discussion, and of course you can browse past archives anonymously.
-* [Stackoverflow](https://stackoverflow.com/questions/tagged/apache-cayenne) is another place to ask questions and search the existing knowledgebase of answers.
 
 {{% gap %}}
 
